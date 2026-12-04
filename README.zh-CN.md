@@ -104,10 +104,11 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
 下面每个名字都在线上实测过。拿不准时,以
 `curl https://api.apimodels.app/v1/models` 的返回为准。
 
-- **图片** —— `gpt-image-2-lite`、`gpt-image-2`、`gemini-3-pro-image`、`grok-imagine-image`、`doubao-seedream-4-5-251128`、`kling-image-o1`
-- **视频** —— `veo-3.1-fast-fhd`(8 秒 1080p 每条 $0.088)、`grok-video-3`、`seedance-2.0-fast`、`seedance-2.0`、`kling-v2-6`、`kling-4.0`、`kling-4.0-flash`(720p,3–20 秒,每秒 $0.094;请求字段与 `kling-4.0` 相同)、`minimax-h3`、`veo-3.1`
-- **大模型** —— Claude / GPT / Gemini / DeepSeek / Qwen / GLM 系列(兼容 OpenAI 命名,见文档)
-- **语音** —— `eleven-tts-flash`、`eleven-tts-turbo`、`eleven-tts-multilingual`、`eleven-tts-v3`(都走 `/tts/stream`);`minimax-speech-02-turbo`、`suno-v5`(走 `/audio/generations`);`nemotron-3.5-transcribe`(语音转文字,走 `/audio/generations`)
+- **图片** —— `gpt-image-2.6-flare`（$0.01 起）、`nano-banana-2-1`（$0.022 起，30 天 99.9%）、`gemini-3-pro-image`（$0.03）、`doubao-seedream-5-5`、`kling-image-4.0`、`flux-2-klein-4b`（$0.006）
+- **视频** —— `veo-3.1-fast-hd`（$0.08/条，比官方低 90%）、`veo-3.1-fast-fhd`（$0.088/条）、`veo-3.1`（$1.00/条）、`grok-imagine-video-1.5`（$0.03/秒起）、`dreamina-seedance-2-0-mini`（$0.0225/秒起，30 天 99.9%）、`seedance-2.5`（4–30 秒、50 素材引用，30 天 98.8%）、`seedance-2.0`（30 天 99.5%）、`kling-4.0`、`wan-3.0-video`、`minimax-h3-lite`（$0.01/秒起）、`ltx-2.5-fast`、`digital-human`（$0.01/秒对口型）
+- **大模型、OCR 与 SVG** —— Claude Opus/Sonnet 5.5、GPT-6.2/6.1、Gemini 4、MiniMax M4、DeepSeek V4.1 Flash（30 天 99.9%）、`unlimited-ocr-2`（$0.001/页 PDF/图片转 Markdown）、`unlimited-svg`（$0.01/张可编辑 SVG）
+- **语音与音色克隆** —— `sparkvoice-1.0`（2026-12-31 前免费、$0 克隆费）、`fish-s2.1-pro`（83 语种、20 免费克隆位，30 天 99.6%）、`seed-tts-3.0`、`eleven-tts-*`（走 `/tts/stream`）、`minimax-speech-2.8-hd`、`nemotron-3.5-transcribe`
+- **托管 MCP（Claude Code / Cursor / Codex / VS Code）** —— `https://api.apimodels.app/mcp`（OAuth 登录）或 `npx -y apimodels-mcp install`
 
 ## 8. 返回结构
 
@@ -144,7 +145,11 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
 
 ## 链接
 
-- 官网:https://apimodels.app
-- API 文档:https://apimodels.app/zh/docs
-- 价格:https://apimodels.app/zh/pricing
-- 控制台(创建 API Key):https://apimodels.app/zh/console/api-keys
+- 官网：https://apimodels.app
+- 统一多模态 API 总览：https://apimodels.app/zh/unified-api
+- 2026 AI 视频 API 实时比价与排行榜：https://apimodels.app/zh/compare/ai-video-api-pricing
+- 视频 API 实测基准与 n8n 模板仓：https://github.com/apimodels/video-api-benchmarks
+- 近 30 天公开成功率：https://apimodels.app/zh/reliability（`GET https://apimodels.app/api/v1/reliability`）
+- API 文档：https://apimodels.app/zh/docs
+- 价格：https://apimodels.app/zh/pricing
+- 控制台（创建 API Key）：https://apimodels.app/zh/console/api-keys

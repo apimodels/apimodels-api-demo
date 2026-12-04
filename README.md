@@ -110,10 +110,11 @@ Full parameter reference: **[apimodels.app/docs](https://apimodels.app/docs)**.
 Every id below was checked against the live API. When in doubt,
 `curl https://api.apimodels.app/v1/models` is the source of truth.
 
-- **Image** — `gpt-image-2-lite`, `gpt-image-2`, `gemini-3-pro-image`, `grok-imagine-image`, `doubao-seedream-4-5-251128`, `kling-image-o1`
-- **Video** — `veo-3.1-fast-fhd` ($0.088 per 8‑second 1080p clip), `grok-video-3`, `seedance-2.0-fast`, `seedance-2.0`, `kling-v2-6`, `kling-4.0`, `kling-4.0-flash` (720p, 3–20 seconds, $0.094 per second; same request fields as `kling-4.0`), `minimax-h3`, `veo-3.1`
-- **LLM** — Claude, GPT, Gemini, DeepSeek, Qwen, GLM families (OpenAI‑compatible names — see docs)
-- **Audio** — `eleven-tts-flash`, `eleven-tts-turbo`, `eleven-tts-multilingual`, `eleven-tts-v3` (all on `/tts/stream`); `minimax-speech-02-turbo`, `suno-v5` (on `/audio/generations`); `nemotron-3.5-transcribe` (speech‑to‑text, on `/audio/generations`)
+- **Image** — `gpt-image-2.6-flare` (from $0.01), `nano-banana-2-1` (from $0.022, 99.9% 30d success), `gemini-3-pro-image` ($0.03), `doubao-seedream-5-5`, `kling-image-4.0`, `flux-2-klein-4b` ($0.006)
+- **Video** — `veo-3.1-fast-hd` ($0.08/clip, 90% below Google official), `veo-3.1-fast-fhd` ($0.088/clip), `veo-3.1` ($1.00/clip), `grok-imagine-video-1.5` (from $0.03/s), `dreamina-seedance-2-0-mini` ($0.0225/s+, 99.9% 30d success), `seedance-2.5` (4–30s, 50 refs, 98.8% 30d success), `seedance-2.0` (99.5% 30d success), `kling-4.0`, `wan-3.0-video`, `minimax-h3-lite` (from $0.01/s), `ltx-2.5-fast`, `digital-human` ($0.01/s lip-sync)
+- **LLM, OCR & SVG** — Claude Opus/Sonnet 5.5, GPT-6.2/6.1, Gemini 4, MiniMax M4, DeepSeek V4.1 Flash (99.9% 30d success), `unlimited-ocr-2` ($0.001/page PDF/image to Markdown), `unlimited-svg` ($0.01/image editable SVG)
+- **Audio & Voice Cloning** — `sparkvoice-1.0` ($0 free trial through 2026-12-31, $0 clone fee), `fish-s2.1-pro` (83 languages, 20 free clones, 99.6% 30d success), `seed-tts-3.0`, `eleven-tts-*` (on `/tts/stream`), `minimax-speech-2.8-hd`, `nemotron-3.5-transcribe`
+- **Hosted MCP (Claude Code, Cursor, Codex, VS Code)** — `https://api.apimodels.app/mcp` (browser OAuth) or `npx -y apimodels-mcp install`
 
 ## 8. Response shape
 
@@ -153,6 +154,10 @@ Curated prompts, each shown next to the clip or image it actually produced:
 ## Links
 
 - Website: https://apimodels.app
+- Unified Multimodal API Overview: https://apimodels.app/unified-api
+- 2026 AI Video API Price & Reliability Leaderboard: https://apimodels.app/compare/ai-video-api-pricing
+- Video API Benchmarks & n8n Templates Repo: https://github.com/apimodels/video-api-benchmarks
+- Public 30-Day Measured Reliability: https://apimodels.app/reliability (`GET https://apimodels.app/api/v1/reliability`)
 - API Docs: https://apimodels.app/docs
 - Pricing: https://apimodels.app/pricing
 - Console (create API keys): https://apimodels.app/console/api-keys
