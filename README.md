@@ -85,7 +85,7 @@ Failed generations are not charged. Live prices: **[apimodels.app/pricing](https
 | Folder | Language | Examples |
 |---|---|---|
 | [`curl/`](./curl) | Shell / cURL | image, image edit, video (+poll), chat, text‑to‑speech, speech‑to‑text, voice clone, balance |
-| [`python/`](./python) | Python 3 | image, video, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
+| [`python/`](./python) | Python 3 | image, video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
 | [`node/`](./node) | Node.js (ESM) | image, video, chat (OpenAI SDK), TTS, speech‑to‑text, balance |
 
 ## 6. Endpoints covered
@@ -111,9 +111,9 @@ Every id below was checked against the live API. When in doubt,
 `curl https://api.apimodels.app/v1/models` is the source of truth.
 
 - **Image** — `gpt-image-2.6-flare` (from $0.01), `nano-banana-2-1` (from $0.022, 99.9% 30d success), `gemini-3-pro-image` ($0.03), `doubao-seedream-5-5`, `kling-image-4.0`, `flux-2-klein-4b` ($0.006)
-- **Video** — `veo-3.1-fast-hd` ($0.08/clip, 90% below Google official), `veo-3.1-fast-fhd` ($0.088/clip), `veo-3.1` ($1.00/clip), `grok-imagine-video-1.5` (from $0.03/s), `dreamina-seedance-2-0-mini` ($0.0225/s+, 99.9% 30d success), `seedance-2.5` (4–30s, 50 refs, 98.8% 30d success), `seedance-2.0` (99.5% 30d success), `kling-4.0`, `wan-3.0-video`, `minimax-h3-lite` (from $0.01/s), `ltx-2.5-fast`, `digital-human` ($0.01/s lip-sync)
+- **Video** — `grok-imagine-video-1.5-lite` (from $0.01/s, 50–64% below SpaceXSI list), `grok-imagine-video-1.5` (from $0.03/s, up to 7 ref images), `veo-3.1-fast-hd` ($0.08/clip, 90% below Google official), `veo-3.1-fast-fhd` ($0.088/clip), `veo-3.1` ($1.00/clip), `seedance-2.5` (4–30s, 50 refs, 1080p unlocked, 98.8% 30d success), `seedance-2.5-lite` ($2.50 flat 15s/30s 720p), `kling-4.0` & `kling-4.0-flash` ($0.094/s+, start-middle-end keyframes & `@subject`), `dreamina-seedance-2-0-mini` ($0.0225/s+, 99.9% 30d success), `seedance-2.0` (99.5% 30d success), `wan-3.0-video`, `minimax-h3-lite` (from $0.01/s), `ltx-2.5-fast`, `digital-human` ($0.01/s lip-sync)
 - **LLM, OCR & SVG** — Claude Opus/Sonnet 5.5, GPT-6.2/6.1, Gemini 4, MiniMax M4, DeepSeek V4.1 Flash (99.9% 30d success), `unlimited-ocr-2` ($0.001/page PDF/image to Markdown), `unlimited-svg` ($0.01/image editable SVG)
-- **Audio & Voice Cloning** — `sparkvoice-1.0` ($0 free trial through 2026-12-31, $0 clone fee), `fish-s2.1-pro` (83 languages, 20 free clones, 99.6% 30d success), `seed-tts-3.0`, `eleven-tts-*` (on `/tts/stream`), `minimax-speech-2.8-hd`, `nemotron-3.5-transcribe`
+- **Audio, Video Dubbing & Voice Cloning** — `seed-audio-1.5` (30-language video dubbing keeping BGM $0.0167/s, silent-video foley $0.025/s, stem splits $0.0015/s), `sparkvoice-1.0` ($0 free trial through 2026-12-31, $0 clone fee), `fish-s2.1-pro` (83 languages, 20 free clones, 99.6% 30d success), `seed-tts-3.0`, `eleven-tts-*` (on `/tts/stream`), `minimax-speech-2.8-hd`, `nemotron-3.5-transcribe`
 - **Hosted MCP (Claude Code, Cursor, Codex, VS Code)** — `https://api.apimodels.app/mcp` (browser OAuth) or `npx -y apimodels-mcp install`
 
 ## 8. Response shape
@@ -156,6 +156,7 @@ Curated prompts, each shown next to the clip or image it actually produced:
 - Website: https://apimodels.app
 - Unified Multimodal API Overview: https://apimodels.app/unified-api
 - 2026 AI Video API Price & Reliability Leaderboard: https://apimodels.app/compare/ai-video-api-pricing
+- Seedance 2.5 vs Kling 4.0 vs Grok Imagine Video 1.5 Guide: https://apimodels.app/blog/grok-imagine-vs-seedance-vs-kling
 - Video API Benchmarks & n8n Templates Repo: https://github.com/apimodels/video-api-benchmarks
 - Public 30-Day Measured Reliability: https://apimodels.app/reliability (`GET https://apimodels.app/api/v1/reliability`)
 - API Docs: https://apimodels.app/docs
