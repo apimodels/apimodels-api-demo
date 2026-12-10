@@ -158,6 +158,7 @@ Curated prompts, each shown next to the clip or image it actually produced:
 - HappyWan (Alibaba Wan 4.0) 45s Video Guide & 184 Prompts: https://apimodels.app/happywan-guide · https://apimodels.app/happywan-prompts
 - Unified Multimodal API Overview: https://apimodels.app/unified-api
 - 2026 AI Video API Price & Reliability Leaderboard: https://apimodels.app/compare/ai-video-api-pricing
+- Kling 25-Model Suite Pricing, Playgrounds & 7 Batch Video Pipelines: https://apimodels.app/access/kling-api-pricing · https://apimodels.github.io/kling-4-0-studio-benchmarks/ · https://apimodels.app/blog/use-kling-without-subscription-pay-as-you-go
 - Seedance 2.5 vs Kling 4.0 vs Grok Imagine Video 1.5 Guide: https://apimodels.app/blog/grok-imagine-vs-seedance-vs-kling
 - Video API Benchmarks & n8n Templates Repo: https://github.com/apimodels/video-api-benchmarks
 - Public 30-Day Measured Reliability: https://apimodels.app/reliability (`GET https://apimodels.app/api/v1/reliability`)
