@@ -79,7 +79,7 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
 | 目录 | 语言 | 示例 |
 |---|---|---|
 | [`curl/`](./curl) | Shell / cURL | 图片、图片编辑、视频(含轮询)、对话、语音合成、语音转文字、音色复刻、余额 |
-| [`python/`](./python) | Python 3 | 图片、视频、对话(OpenAI SDK)、向量、TTS、语音转文字、余额 |
+| [`python/`](./python) | Python 3 | 图片、Nano Banana 3（透明底 PNG / 3–6 层拆图 / 局部遮罩 / 分层 SVG）、视频、对话(OpenAI SDK)、向量、TTS、语音转文字、余额 |
 | [`node/`](./node) | Node.js (ESM) | 图片、视频、对话(OpenAI SDK)、TTS、语音转文字、余额 |
 
 ## 6. 覆盖的端点
@@ -104,8 +104,8 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
 下面每个名字都在线上实测过。拿不准时,以
 `curl https://api.apimodels.app/v1/models` 的返回为准。
 
-- **图片** —— `gpt-image-2.6-flare`（$0.01 起）、`nano-banana-2-1`（$0.022 起，30 天 99.9%）、`gemini-3-pro-image`（$0.03）、`doubao-seedream-5-5`、`kling-image-4.0`、`flux-2-klein-4b`（$0.006）
-- **视频** —— `veo-3.1-fast-hd`（$0.08/条，比官方低 90%）、`veo-3.1-fast-fhd`（$0.088/条）、`veo-3.1`（$1.00/条）、`grok-imagine-video-1.5`（$0.03/秒起）、`dreamina-seedance-2-0-mini`（$0.0225/秒起，30 天 99.9%）、`seedance-2.5`（4–30 秒、50 素材引用，30 天 98.8%）、`seedance-2.0`（30 天 99.5%）、`kling-4.0`、`wan-3.0-video`、`minimax-h3-lite`（$0.01/秒起）、`ltx-2.5-fast`、`digital-human`（$0.01/秒对口型）
+- **图片** —— `nano-banana-3`（0.5K/1K $0.02、2K $0.03、4K $0.06、8K 10880px $0.10，比 Google 官方低 40.5%–70.6%；原生 4 通道透明底 PNG、3–6 层自动拆图、`mask_url` 局部遮罩与可编辑分层 SVG）、`gpt-image-2.6-flare`（$0.01 起）、`nano-banana-2-1`（$0.022 起，30 天 99.9%）、`gemini-3-pro-image`（$0.03）、`doubao-seedream-5-5`、`kling-image-4.0`、`flux-2-klein-4b`（$0.006）
+- **视频** —— `happywan`（阿里万相 4.0，2–45 秒单次直出有声视频、70 参考素材与 1080P 视频编辑，$0.05/秒起）、`veo-3.1-fast-hd`（$0.08/条，比官方低 90%）、`veo-3.1-fast-fhd`（$0.088/条）、`veo-3.1`（$1.00/条）、`grok-imagine-video-1.5`（$0.03/秒起）、`dreamina-seedance-2-0-mini`（$0.0225/秒起，30 天 99.9%）、`seedance-2.5`（4–30 秒、50 素材引用，30 天 98.8%）、`seedance-2.0`（30 天 99.5%）、`kling-4.0`、`wan-3.0-video`、`minimax-h3-lite`（$0.01/秒起）、`ltx-2.5-fast`、`digital-human`（$0.01/秒对口型）
 - **大模型、OCR 与 SVG** —— Claude Opus/Sonnet 5.5、GPT-6.2/6.1、Gemini 4、MiniMax M4、DeepSeek V4.1 Flash（30 天 99.9%）、`unlimited-ocr-2`（$0.001/页 PDF/图片转 Markdown）、`unlimited-svg`（$0.01/张可编辑 SVG）
 - **语音与音色克隆** —— `sparkvoice-1.0`（2026-12-31 前免费、$0 克隆费）、`fish-s2.1-pro`（83 语种、20 免费克隆位，30 天 99.6%）、`seed-tts-3.0`、`eleven-tts-*`（走 `/tts/stream`）、`minimax-speech-2.8-hd`、`nemotron-3.5-transcribe`
 - **托管 MCP（Claude Code / Cursor / Codex / VS Code）** —— `https://api.apimodels.app/mcp`（OAuth 登录）或 `npx -y apimodels-mcp install`
@@ -146,6 +146,8 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
 ## 链接
 
 - 官网：https://apimodels.app
+- Nano Banana 3 在线体验、逐档比价与 6 组真机测评：https://apimodels.app/zh/models/nano-banana-3 · https://apimodels.app/zh/access/nano-banana-3-api-pricing · https://apimodels.app/zh/blog/nano-banana-3-deep-review
+- HappyWan（万相 4.0）45 秒工程指南与 184 案例库：https://apimodels.app/zh/happywan-guide · https://apimodels.app/zh/happywan-prompts
 - 统一多模态 API 总览：https://apimodels.app/zh/unified-api
 - 2026 AI 视频 API 实时比价与排行榜：https://apimodels.app/zh/compare/ai-video-api-pricing
 - 视频 API 实测基准与 n8n 模板仓：https://github.com/apimodels/video-api-benchmarks
