@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Zero-dependency Python 3.9+ runner for Kling 4.5 Preview (kling-4.5-preview) on APIMODELS:
+Zero-dependency Python 3.9+ runner for Kling 4.5 (kling-4.5-preview) on APIMODELS:
   1) 480p Sample Mode ($0.065/s, 3-45s or "auto", up to 52k ASCII / 22k CJK storyboard prompts)
   2) 14-day draft_task_id promotion to frame-locked 1080p master ($0.25/s)
   3) Optional 4K UHD super-resolution chaining via FlashVSR (flashvsr)
@@ -64,7 +64,7 @@ def print_dry_run() -> None:
     direct_1080p = takes * sec * RATE_1080P
     sample_pipeline = takes * sec * RATE_480P + 1 * sec * RATE_1080P
     saved_pct = (1.0 - sample_pipeline / direct_1080p) * 100.0
-    print("=== Kling 4.5 Preview (kling-4.5-preview) Unit Economics Dry-Run ===")
+    print("=== Kling 4.5 (kling-4.5-preview) Unit Economics Dry-Run ===")
     print(f"Endpoint       : POST {BASE_URL}")
     print(f"480p Sample    : ${RATE_480P:.3f}/s  (3s=${3*RATE_480P:.3f}, 15s=${15*RATE_480P:.3f}, 45s=${45*RATE_480P:.3f})")
     print(f"1080p Final    : ${RATE_1080P:.2f}/s   (5s=${5*RATE_1080P:.2f}, 15s=${15*RATE_1080P:.2f}, 45s=${45*RATE_1080P:.2f})")
