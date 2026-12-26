@@ -47,28 +47,24 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
   -d '{ "model": "gpt-image-2-lite", "prompt": "一只在咖啡店当咖啡师的小熊猫,影棚灯光", "size": "1024x1024", "response_format": "url" }'
 ```
 
-## 4. $0.10 体验额度够跑哪些示例
+## 4. $0.20 体验额度够跑哪些示例
 
-体验额度是 **$0.10**。除了音色复刻,本仓库每个示例单独都跑得起,但不能一口气全跑:光视频
-一条就是 $0.088。想用体验额度看视频,就先跑视频示例;跑完还够跑对话、向量和语音合成。
+新账号注册默认赠送 **$0.20** 体验金（同一 IP 每 48 小时限领一次）。除了音色复刻，本仓库每个示例单独都能免充值直接跑通：
 
-| 示例 | 模型 | 单次花费 | $0.10 够吗 |
+| 示例 | 模型 | 单次花费 | $0.20 够吗 |
 |---|---|---|---|
 | `chat-*` | `claude-sonnet-4-6` | 不到 $0.001(按 token) | 够 |
 | `embeddings.py` | `text-embedding-3-small` | 不到一分钱 | 够 |
 | `text-to-speech.*` | `eleven-tts-flash` | 约 $0.004(触发最低计费) | 够 |
 | `transcribe.*` | `nemotron-3.5-transcribe` | 每分钟音频 $0.0025 | 够(但要你自己的音频外链) |
-| `image-generation.*` | `gpt-image-2-lite` 1024×1024 | $0.008 | 够 |
-| `image-edit.sh` | `gpt-image-2-lite` 1536×1024 | $0.015 | 够(但要你自己的图片外链) |
-| `video-generation.*` | `veo-3.1-fast-fhd` | 每条 $0.088(固定价) | 单独够 —— 请第一个跑 |
+| `image-generation.*` | `nano-banana-3` 1K | $0.02 | 够 |
+| `seedance_2_0_mini_fast_batch_100.py --smoke-test` | `dreamina-seedance-2-0-mini`（5秒480p带音轨） | **$0.1125**（真人用 `seedance-2.0-mini` 为 **$0.14**） | **够 —— 完整跑通全模态有声视频** |
+| `video-generation.*` | `veo-3.1-lite` | 每条 $0.08(固定价) | 够 |
 | `voice-clone.sh` | MiniMax 音色复刻 | **每个音色一次性 $15.80** | **不够**,先充值 |
 
 花钱之前有两件事值得先知道:
 
-- **视频是唯一的"大头"。** `veo-3.1-fast-fhd` 一条 8 秒 1080p 是 $0.088(720p 版
-  `veo-3.1-fast-hd` 是 $0.08),$0.10 体验额度跑得起。很多别的视频模型比整个体验额度还贵
-  —— `grok-video-3` 最短 6 秒要 $0.24,`seedance-2.0-fast` 480p 最短 4 秒要 $0.28 ——
-  会直接返回 `402 Insufficient credits`。
+- **试用与跑量优先选 ≤$0.05/秒档位。** `dreamina-seedance-2-0-mini` 480p 仅 **$0.0225/秒**（5 秒 **$0.1125**，比 fal.ai 低 69%），BytePlus 官方直连 `seedance-2.0-mini` 480p 仅 **$0.028/秒**（官方 8 折，5 秒 **$0.14**，支持真人照片与 `asset://` 持久角色库），`seedance-2.0-fast` 480p 仅 **$0.050/秒**（官方 9 折，5 秒 $0.25）。详见 **[Seedance 2.0 Mini 与 Fast 批量 API 指南](https://apimodels.app/zh/access/seedance-2-0-mini-fast-api)**。
 - **音色复刻是一口价 $15.80**,在复刻成功那一刻扣一次,不是按秒/按字计费。这是上游
   自定义音色费原样透传。跑 `curl/voice-clone.sh` 之前请先看文件开头的提示。
 
@@ -79,7 +75,7 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
 | 目录 | 语言 | 示例 |
 |---|---|---|
 | [`curl/`](./curl) | Shell / cURL | 图片、图片编辑、视频(含轮询)、对话、语音合成、语音转文字、音色复刻、余额 |
-| [`python/`](./python) | Python 3 | 图片、Nano Banana 3（透明底 PNG / 3–6 层拆图 / 局部遮罩 / 分层 SVG）、视频、对话(OpenAI SDK)、向量、TTS、语音转文字、余额 |
+| [`python/`](./python) | Python 3 | 图片、Nano Banana 3（透明底 PNG / 3–6 层拆图 / 局部遮罩 / 分层 SVG）、**Seedance 2.0 Mini (`$0.0225–$0.028/秒`) & Fast (`$0.050/秒`) 百条并发批量脚本 (`seedance_2_0_mini_fast_batch_100.py`)**、视频、对话(OpenAI SDK)、向量、TTS、语音转文字、余额 |
 | [`node/`](./node) | Node.js (ESM) | 图片、视频、对话(OpenAI SDK)、TTS、语音转文字、余额 |
 
 ## 6. 覆盖的端点

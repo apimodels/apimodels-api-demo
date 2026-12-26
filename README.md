@@ -49,31 +49,24 @@ curl -X POST https://api.apimodels.app/v1/images/generations \
   -d '{ "model": "gpt-image-2-lite", "prompt": "a red panda barista, studio light", "size": "1024x1024", "response_format": "url" }'
 ```
 
-## 4. What a $0.10 balance actually buys
+## 4. What your $0.20 trial balance actually buys
 
-The trial credit is **$0.10**. Every example in this repo except voice cloning fits
-inside that on its own, but not all of them back to back: the video clip alone is
-$0.088. Run the video example first if you want to see it on trial credit; chat,
-embeddings and text‑to‑speech still fit after it.
+New personal Google/Alipay/email signups receive **$0.20** in trial credit (1 account per IP per 48h). Every example in this repo except voice cloning fits inside that on its own:
 
-| Example | Model | Cost per run | Fits in $0.10? |
+| Example | Model | Cost per run | Fits in $0.20? |
 |---|---|---|---|
 | `chat-*` | `claude-sonnet-4-6` | < $0.001 (token‑based) | yes |
 | `embeddings.py` | `text-embedding-3-small` | fractions of a cent | yes |
 | `text-to-speech.*` | `eleven-tts-flash` | ~$0.004 (min charge) | yes |
 | `transcribe.*` | `nemotron-3.5-transcribe` | $0.0025 per audio minute | yes (needs your own audio URL) |
-| `image-generation.*` | `gpt-image-2-lite` @ 1024×1024 | $0.008 | yes |
-| `image-edit.sh` | `gpt-image-2-lite` @ 1536×1024 | $0.015 | yes (needs your own image URL) |
-| `video-generation.*` | `veo-3.1-fast-fhd` | $0.088 flat | yes — on its own, run it first |
+| `image-generation.*` | `nano-banana-3` @ 1K | $0.02 | yes |
+| `seedance_2_0_mini_fast_batch_100.py --smoke-test` | `dreamina-seedance-2-0-mini` (5s 480p w/ audio) | **$0.1125** (`seedance-2.0-mini` real-person = **$0.14**) | **yes — full multimodal video + audio** |
+| `video-generation.*` | `veo-3.1-lite` | $0.08 flat | yes |
 | `voice-clone.sh` | MiniMax voice cloning | **$15.80 once per voice** | **no** — top up first |
 
 Two things worth knowing before you spend:
 
-- **Video is the expensive modality.** `veo-3.1-fast-fhd` is $0.088 for one 8‑second
-  1080p clip (its 720p version, `veo-3.1-fast-hd`, is $0.08), so it fits in the $0.10
-  trial credit. Many other video models cost more than the whole trial credit —
-  `grok-video-3` is $0.24 for its 6‑second minimum, `seedance-2.0-fast` $0.28 for a
-  4‑second 480p clip — and will return `402 Insufficient credits`.
+- **Pick sub-$0.05/s tiers for your $0.20 trial smoke test.** `dreamina-seedance-2-0-mini` is **$0.0225/s** at 480p (5s = **$0.1125**, 69% below fal.ai) and BytePlus Official Direct `seedance-2.0-mini` is **$0.028/s** at 480p (5s = **$0.14**, 20% below official, accepts real-person photos & `asset://`). `seedance-2.0-fast` is **$0.050/s** at 480p (10% below official, 5s = $0.25). Flagship 1080p/4K video models (`seedance-2.6`, `kling-4.5` default 1080p) exceed $0.20 and return `402 Insufficient credits` unless you top up ($10 min, non-expiring). See **[Seedance 2.0 Mini & Fast Batch API Guide](https://apimodels.app/access/seedance-2-0-mini-fast-api)**.
 - **Voice cloning is a flat $15.80**, charged once when the clone succeeds. That is
   the upstream custom‑voice fee at cost, not a per‑second rate. Read the warning at
   the top of `curl/voice-clone.sh` before running it.
@@ -85,7 +78,7 @@ Failed generations are not charged. Live prices: **[apimodels.app/pricing](https
 | Folder | Language | Examples |
 |---|---|---|
 | [`curl/`](./curl) | Shell / cURL | image, image edit, video (+poll), chat, text‑to‑speech, speech‑to‑text, voice clone, balance |
-| [`python/`](./python) | Python 3 | image, Nano Banana 3 (RGBA PNG, 3–6 layer split, `mask_url`, SVG), video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
+| [`python/`](./python) | Python 3 | image, Nano Banana 3 (RGBA PNG, 3–6 layer split, `mask_url`, SVG), **Seedance 2.0 Mini (`$0.0225–$0.028/s`) & Fast (`$0.050/s`) 100-clip batch runner (`seedance_2_0_mini_fast_batch_100.py`)**, video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
 | [`node/`](./node) | Node.js (ESM) | image, video, chat (OpenAI SDK), TTS, speech‑to‑text, balance |
 
 ## 6. Endpoints covered
