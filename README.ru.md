@@ -28,6 +28,7 @@
 - **[Как исправить ошибку OpenAI `403 unsupported_country_region_territory` и блокировки Gemini](https://apimodels.app/ru/access/unsupported-country-region-territory-api-fix)**
 - **[Настройка Claude Code за 3 минуты (`ANTHROPIC_BASE_URL`)](https://apimodels.app/ru/docs/claude-code)** · **[Cursor IDE + MCP](https://apimodels.app/ru/docs/cursor)** · **[n8n](https://apimodels.app/ru/docs/n8n)** · **[CC Switch в 1 клик](https://apimodels.app/ru/docs/cc-switch)**
 - **[Шпаргалка в Teletype (`@apimodels`)](https://teletype.in/@apimodels/13ALBcSzzlC)** · **[Разбор экономики на VC.ru](https://vc.ru/id6230760/3356907-kak-my-perestali-teryat-160-mes-na-6-ii-podpiskah-i-virtualnyh-kartah-perehod-na-edinyi-api-s-oplatoi-v-usdt)** · **[Пайплайн 2D/3D/Видео/Аудио на DTF.ru](https://dtf.ru/id3586866/5499202-paiplain-indi-razrabotchika-2026-spraity-3d-glb-kling-45-veo-31-lite-suno-i-elevenlabs-za-usdt-bez-kart)** · **[Интерактивный тест пинга (Hugging Face)](https://huggingface.co/spaces/apimodels/AI-API-Region-403-Doctor-Claude-Code-USDT)**
+- **Прикладные гайды на русском**: **[1 006 аниме-клипов Kling 4.5 + манга (DTF.ru)](https://dtf.ru/id3586866/5499228-analiz-anime-klipov-v-kling-4-5)** · **[Юнит-экономика 100 UGC-роликов за $30 (VC.ru)](https://vc.ru/id6230760/3356918-unit-ekonomika-ii-video-dlya-ugc-i-e-commerce)** · **[Живой SVG со слоями + 3D .glb для Blender (Teletype)](https://teletype.in/@apimodels/QvTFTMahscq)** · **[60с 2K таймлайн PixVerse V7 + Suno + разбор 6 ошибок API (Teletype)](https://teletype.in/@apimodels/26oI1air4Za)**
 
 ---
 
