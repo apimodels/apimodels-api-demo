@@ -1,0 +1,95 @@
+# APIMODELS — Официальные примеры API (Claude Code, Cursor, GPT-6, Gemini, Видео и 3D без зарубежной карты)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Русский портал](https://img.shields.io/badge/Сайт-apimodels.app%2Fru-F5FF60)](https://apimodels.app/ru)
+[![Оплата USDT](https://img.shields.io/badge/Оплата-USDT%20BEP20%20%2F%20TRC20-26A17B)](https://apimodels.app/ru/access/claude-openai-gemini-api-usdt-russia-cis)
+[![Документация](https://img.shields.io/badge/Docs-API%20Reference-blue)](https://apimodels.app/ru/docs/llm)
+
+Готовые рабочие примеры для единого шлюза **[APIMODELS](https://apimodels.app/ru)** — один API-ключ и один бессрочный долларовый баланс для вызова **190+ моделей**: текстовых LLM (**Claude Opus/Sonnet 5.5**, **GPT-6.3 Astra / Sol**, **Gemini 4**, **Grok**, **DeepSeek**), генерации видео со звуком (**Kling 4.5**, **Seedance 2.6**, **Seedance 2.0 Mini**, **PixVerse V7**), прозрачной графики (**Nano Banana 3**, **Seedream 5.5**), озвучки и 3D-сеток (**Seed3D 3.0**, **Hunyuan 3D 3.6**, **Tripo H3.5**).
+
+> English version: **[README.md](./README.md)** · 中文说明: **[README.zh-CN.md](./README.zh-CN.md)**
+
+---
+
+## Почему этот репозиторий полезен разработчикам из РФ, СНГ и Гонконга (`hkg1`)
+
+1. **Прямой HTTPS без VPN и без ошибки `403 unsupported_country_region_territory`**: запросы к `https://api.apimodels.app` проходят напрямую с локальных машин (РФ, Казахстан, Беларусь, Армения, Грузия, Узбекистан, Гонконг) и из Serverless Edge-функций (`Vercel hkg1`, `Cloudflare Workers`). Включённый европейский VPN также не вызывает блокировку ключа.
+2. **Прямое пополнение в USDT (`BEP-20` и `TRC-20`) от $10 без посредников**:
+   - **BNB Chain (`BEP-20`)** — рекомендуется для пополнений на `$10–$100` (сетевой газ всего `~$0.10–$0.30`).
+   - **Tron (`TRC-20`)**, **Alipay** и **Stripe** (для карт банков Казахстана, Армении, ЕС, Гонконга с автовыдачей PDF-инвойсов).
+   - **Точное зачисление по сумме с копейками**: для пакета `$10` система назначает перевод `9.99 USDT` -> после подтверждения блока на баланс автоматически зачисляются полные **`$10.00 USD`** (при выводе с биржи учитывайте комиссию биржи, чтобы на адрес дошла ровно указанная сумма).
+3. **Честная экономика без сгорающих подписок**: при регистрации начисляются бесплатные **`$0.20`**, баланс **никогда не сгорает**, а любые неуспешные вызовы (ошибки `HTTP 400`, таймауты или отказы автомодерации) тарифицируются по **`$0.00`**.
+
+Подробные руководства на русском языке:
+- **[Claude Code, Cursor, GPT-6 и видео-API из РФ и СНГ с оплатой USDT (BEP-20 / TRC-20)](https://apimodels.app/ru/access/claude-openai-gemini-api-usdt-russia-cis)**
+- **[Как исправить ошибку OpenAI `403 unsupported_country_region_territory` и блокировки Gemini](https://apimodels.app/ru/access/unsupported-country-region-territory-api-fix)**
+- **[Настройка Claude Code за 3 минуты (`ANTHROPIC_BASE_URL`)](https://apimodels.app/ru/docs/claude-code)**
+- **[Подключение Cursor IDE и облачного MCP-сервера (25 инструментов)](https://apimodels.app/ru/docs/cursor)**
+
+---
+
+## 1. Диагностика сети и генерация конфигов одной командой (`0` зависимостей)
+
+Запустите скрипт `python/region_403_doctor_and_router.py` (использует только стандартную библиотеку Python 3, `pip install` не нужен):
+
+```bash
+# Проверка прямого HTTPS-доступа к каталогу 190+ моделей и вывод конфигов ($0.00):
+python3 python/region_403_doctor_and_router.py --check-network --print-configs
+
+# Боевой smoke-тест сразу трёх провайдеров (Claude Sonnet 5.5 + GPT-6 Sol + Gemini 4 Carbon, <$0.002):
+export APIMODELS_API_KEY="sk_ваш_ключ"
+python3 python/region_403_doctor_and_router.py --smoke-test
+```
+
+---
+
+## 2. Подключение Claude Code, Cursor и OpenAI Codex без подписки $20–$200/мес
+
+### Claude Code (`~/.claude/settings.json`)
+```json
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.apimodels.app",
+    "ANTHROPIC_AUTH_TOKEN": "sk_ваш_ключ_apimodels",
+    "ANTHROPIC_MODEL": "claude-opus-5-5"
+  }
+}
+```
+*(Важно: не добавляйте `/v1/messages` в конец `ANTHROPIC_BASE_URL` — Claude Code подставляет путь автоматически.)*
+
+### Cursor IDE / Claude Desktop — Облачный OAuth MCP (`~/.cursor/mcp.json`)
+```json
+{
+  "mcpServers": {
+    "apimodels": {
+      "url": "https://api.apimodels.app/mcp"
+    }
+  }
+}
+```
+
+### OpenAI Codex CLI (`~/.codex/config.toml`)
+```toml
+model_provider = "apimodels"
+model = "gpt-6-sol"
+
+[model_providers.apimodels]
+name = "APIMODELS"
+base_url = "https://api.apimodels.app/v1"
+env_key = "APIMODELS_API_KEY"
+wire_api = "responses"
+```
+
+---
+
+## 3. Что можно протестировать бесплатно сразу после регистрации на бонусные `$0.20`
+
+| Скрипт в репозитории | Модель | Стоимость запуска | Укладывается в стартовые `$0.20`? |
+|---|---|---|---|
+| `python/region_403_doctor_and_router.py --smoke-test` | `claude-sonnet-5-5` + `gpt-6-sol` + `gemini-4-carbon` | `< $0.002` | **Да** |
+| `python/image-generation.py` | `nano-banana-3` (1K прозрачный RGBA PNG) | **`$0.02`** | **Да** |
+| `python/seedance_2_0_mini_fast_batch_100.py --smoke-test` | `dreamina-seedance-2-0-mini` (5с 480p видео со звуком) | **`$0.1125`** (`seedance-2.0-mini` = `$0.14`) | **Да — полноценный MP4 со звуком** |
+| `curl/text-to-speech.sh` | `eleven-tts-flash` | `~$0.004` | **Да** |
+| `python/clean_rgba_to_3d_router.py` | `nano-banana-3` -> `seed3d-3.0` / `hunyuan-3d-3.6` / `tripo-3d` | от `$0.15` (после пополнения от `$10`) | Для пакета 3D пополните от `$10` |
+
+Актуальный прайс-лист всех моделей: **[apimodels.app/ru/models](https://apimodels.app/ru/models)** · Статистика аптайма за 30 дней: **[apimodels.app/reliability](https://apimodels.app/reliability)**.

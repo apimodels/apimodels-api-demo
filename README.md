@@ -10,7 +10,7 @@ and embedding** models (GPT‑Image, Gemini, Grok, Seedance, Kling, VEO,
 Claude, ElevenLabs and more), at up to **60–95% lower cost** than calling each
 provider directly.
 
-> 中文说明见 **[README.zh-CN.md](./README.zh-CN.md)**
+> 中文说明见 **[README.zh-CN.md](./README.zh-CN.md)** · На русском (РФ/СНГ, Claude Code & USDT): **[README.ru.md](./README.ru.md)**
 
 These examples use **only the public API**. There are no secrets in this repo — you
 bring your own API key, which you generate yourself on our website.
@@ -78,7 +78,7 @@ Failed generations are not charged. Live prices: **[apimodels.app/pricing](https
 | Folder | Language | Examples |
 |---|---|---|
 | [`curl/`](./curl) | Shell / cURL | image, image edit, video (+poll), chat, text‑to‑speech, speech‑to‑text, voice clone, balance |
-| [`python/`](./python) | Python 3 | image, Nano Banana 3 (RGBA PNG, 3–6 layer split, `mask_url`, SVG), **Seedance 2.0 Mini (`$0.0225–$0.028/s`) & Fast (`$0.050/s`) 100-clip batch runner (`seedance_2_0_mini_fast_batch_100.py`)**, video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
+| [`python/`](./python) | Python 3 | image, Nano Banana 3 (RGBA PNG, 3–6 layer split, `mask_url`, SVG), **Region-403 Doctor & Claude/GPT-6/Gemini Router (`region_403_doctor_and_router.py`)**, **Cloud 3D RGBA-to-GLB/USDZ/STL Router (`clean_rgba_to_3d_router.py`)**, **Seedance 2.0 Mini (`$0.0225–$0.028/s`) & Fast (`$0.050/s`) 100-clip batch runner (`seedance_2_0_mini_fast_batch_100.py`)**, video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
 | [`node/`](./node) | Node.js (ESM) | image, video, chat (OpenAI SDK), TTS, speech‑to‑text, balance |
 
 ## 6. Endpoints covered
