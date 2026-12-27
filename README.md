@@ -78,7 +78,8 @@ Failed generations are not charged. Live prices: **[apimodels.app/pricing](https
 | Folder | Language | Examples |
 |---|---|---|
 | [`curl/`](./curl) | Shell / cURL | image, image edit, video (+poll), chat, text‑to‑speech, speech‑to‑text, voice clone, balance |
-| [`python/`](./python) | Python 3 | image, Nano Banana 3 (RGBA PNG, 3–6 layer split, `mask_url`, SVG), **Region-403 Doctor & Claude/GPT-6/Gemini Router (`region_403_doctor_and_router.py`)**, **Cloud 3D RGBA-to-GLB/USDZ/STL Router (`clean_rgba_to_3d_router.py`)**, **Seedance 2.0 Mini (`$0.0225–$0.028/s`) & Fast (`$0.050/s`) 100-clip batch runner (`seedance_2_0_mini_fast_batch_100.py`)**, video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
+| [`python/`](./python) | Python 3 | image, Nano Banana 3 (RGBA PNG, 3–6 layer split, `mask_url`, SVG), **Zero-Dep Multimodal Telegram Bot (`telegram_multimodal_bot_stdlib.py`)**, **Region-403 Doctor & Claude/GPT-6/Gemini Router (`region_403_doctor_and_router.py`)**, **Cloud 3D RGBA-to-GLB/USDZ/STL Router (`clean_rgba_to_3d_router.py`)**, **Seedance 2.0 Mini (`$0.0225–$0.028/s`) & Fast (`$0.050/s`) 100-clip batch runner (`seedance_2_0_mini_fast_batch_100.py`)**, video, Seedance 2.5 / Kling 4.0 / Grok 1.5 tier router, chat (OpenAI SDK), embeddings, TTS, speech‑to‑text, balance |
+| [`n8n/`](./n8n) | n8n JSON | Import-ready 403-free Telegram Multimodal Bot workflow (`Claude Sonnet 5.5` + `Google VEO 3.1 Lite` 8s audio MP4 async polling loop) |
 | [`node/`](./node) | Node.js (ESM) | image, video, chat (OpenAI SDK), TTS, speech‑to‑text, balance |
 
 ## 6. Endpoints covered

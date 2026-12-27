@@ -22,9 +22,11 @@
 
 Подробные руководства на русском языке:
 - **[Claude Code, Cursor, GPT-6 и видео-API из РФ и СНГ с оплатой USDT (BEP-20 / TRC-20)](https://apimodels.app/ru/access/claude-openai-gemini-api-usdt-russia-cis)**
+- **[Как убрать ошибку 403 в n8n, Dify и Telegram-ботах на серверах в РФ, Беларуси и Гонконге](https://apimodels.app/ru/access/n8n-dify-telegram-bot-openai-claude-403-fix)**
+- **[Kling 4.5, Seedance 2.6, Veo 3.1 Lite ($0.08), Suno и ElevenLabs без 5 подписок и виртуальных карт](https://apimodels.app/ru/access/kling-seedance-suno-elevenlabs-russia-usdt)**
+- **[Сравнение OpenRouter (5.5% комиссия), рублёвых реселлеров и APIMODELS (0% ввод USDT + видео и 3D)](https://apimodels.app/ru/access/openrouter-proxy-multimodal-api-usdt-alternative)**
 - **[Как исправить ошибку OpenAI `403 unsupported_country_region_territory` и блокировки Gemini](https://apimodels.app/ru/access/unsupported-country-region-territory-api-fix)**
-- **[Настройка Claude Code за 3 минуты (`ANTHROPIC_BASE_URL`)](https://apimodels.app/ru/docs/claude-code)**
-- **[Подключение Cursor IDE и облачного MCP-сервера (25 инструментов)](https://apimodels.app/ru/docs/cursor)**
+- **[Настройка Claude Code за 3 минуты (`ANTHROPIC_BASE_URL`)](https://apimodels.app/ru/docs/claude-code)** · **[Cursor IDE + MCP](https://apimodels.app/ru/docs/cursor)** · **[n8n](https://apimodels.app/ru/docs/n8n)** · **[CC Switch в 1 клик](https://apimodels.app/ru/docs/cc-switch)**
 
 ---
 
@@ -87,6 +89,8 @@ wire_api = "responses"
 | Скрипт в репозитории | Модель | Стоимость запуска | Укладывается в стартовые `$0.20`? |
 |---|---|---|---|
 | `python/region_403_doctor_and_router.py --smoke-test` | `claude-sonnet-5-5` + `gpt-6-sol` + `gemini-4-carbon` | `< $0.002` | **Да** |
+| `python/telegram_multimodal_bot_stdlib.py` | Telegram-бот без зависимостей (`Claude 5.5` + `Nano Banana 3` + `VEO 3.1 Lite`) | `$0.02` фото / `$0.12` 8с видео со звуком | **Да** |
+| `n8n/telegram-claude-veo-403-free-workflow.json` | Готовый JSON-шаблон для n8n (`Claude 5.5` + `VEO 3.1 Lite` 8с MP4) | `$0.12` за 8с видео со звуком | **Да** |
 | `python/image-generation.py` | `nano-banana-3` (1K прозрачный RGBA PNG) | **`$0.02`** | **Да** |
 | `python/seedance_2_0_mini_fast_batch_100.py --smoke-test` | `dreamina-seedance-2-0-mini` (5с 480p видео со звуком) | **`$0.1125`** (`seedance-2.0-mini` = `$0.14`) | **Да — полноценный MP4 со звуком** |
 | `curl/text-to-speech.sh` | `eleven-tts-flash` | `~$0.004` | **Да** |
