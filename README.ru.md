@@ -27,6 +27,7 @@
 - **[Сравнение OpenRouter (5.5% комиссия), рублёвых реселлеров и APIMODELS (0% ввод USDT + видео и 3D)](https://apimodels.app/ru/access/openrouter-proxy-multimodal-api-usdt-alternative)**
 - **[Как исправить ошибку OpenAI `403 unsupported_country_region_territory` и блокировки Gemini](https://apimodels.app/ru/access/unsupported-country-region-territory-api-fix)**
 - **[Настройка Claude Code за 3 минуты (`ANTHROPIC_BASE_URL`)](https://apimodels.app/ru/docs/claude-code)** · **[Cursor IDE + MCP](https://apimodels.app/ru/docs/cursor)** · **[n8n](https://apimodels.app/ru/docs/n8n)** · **[CC Switch в 1 клик](https://apimodels.app/ru/docs/cc-switch)**
+- **[Шпаргалка в Teletype (`@apimodels`)](https://teletype.in/@apimodels/13ALBcSzzlC)** · **[Интерактивный тест пинга и генератор конфигов (Hugging Face)](https://huggingface.co/spaces/apimodels/AI-API-Region-403-Doctor-Claude-Code-USDT)**
 
 ---
 
