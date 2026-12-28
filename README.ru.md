@@ -1,5 +1,7 @@
 # APIMODELS — Официальные примеры API (Claude Code, Cursor, GPT-6, Gemini, Видео и 3D без зарубежной карты)
 
+[![APIMODELS 30d Reliability](https://apimodels.app/api/v1/badge/overall.svg)](https://apimodels.app/reliability) [![Kling 4.5 Rate & Status](https://apimodels.app/api/v1/badge/kling-4.5.svg)](https://apimodels.app/models/kling-4.5) [![Seedance 2.0 Mini](https://apimodels.app/api/v1/badge/seedance-2.0-mini.svg)](https://apimodels.app/access/seedance-2-0-mini-fast-api) [![Nano Banana 3](https://apimodels.app/api/v1/badge/nano-banana-3.svg)](https://apimodels.app/models/nano-banana-3) [![GPT-6 Luna](https://apimodels.app/api/v1/badge/gpt-6-luna.svg)](https://apimodels.app/models/gpt-6-luna)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Русский портал](https://img.shields.io/badge/Сайт-apimodels.app%2Fru-F5FF60)](https://apimodels.app/ru)
 [![Оплата USDT](https://img.shields.io/badge/Оплата-USDT%20BEP20%20%2F%20TRC20-26A17B)](https://apimodels.app/ru/access/claude-openai-gemini-api-usdt-russia-cis)
