@@ -138,6 +138,10 @@ keep — the result URL stops working after that.
 
 [MIT](./LICENSE) — use these examples freely in your own projects.
 
+## Companion Open-Source Studio: CharaCraft (`4,479` MIT Assets + `/mcp`)
+
+- **[CharaCraft — Open-Source 2D Anime & Western Comic AI Character Studio](https://github.com/stimQQ/characraft)** ([Live Studio](https://characraft.wqtfdmscd.workers.dev) · [Remote Streamable HTTP `/mcp`](https://characraft.wqtfdmscd.workers.dev/mcp) · [Zero-Dep Python Pipeline Gist](https://gist.github.com/stimQQ/ca03aa9c197128b1cbc0c0bb49aaaf0a)) — **4,479** MIT-licensed 2D anime & Western comic reference assets (1,000 3:2 turnaround sheets, 1,400 outfits across 96 silhouettes × 15 colorways, 640 multi-color portraits, and 1,439 multi-angle pose mannequins & depth maps) wired directly to **`doubao-seedream-5-5`** multi-reference synthesis and **`happywan`** motion video generation on `https://api.apimodels.app/v1`.
+
 ## Prompt libraries
 
 Curated prompts, each shown next to the clip or image it actually produced:
@@ -150,6 +154,7 @@ Curated prompts, each shown next to the clip or image it actually produced:
 ## Links
 
 - Website: https://apimodels.app
+- CharaCraft Open-Source 2D Anime & Comic AI Character Studio (`4,479` MIT assets + `/mcp` server): https://github.com/stimQQ/characraft · https://characraft.wqtfdmscd.workers.dev
 - Nano Banana 3 API Playground & Docs ($0.02–$0.10, RGBA PNG, Layer Split, `mask_url`, SVG): https://apimodels.app/models/nano-banana-3 · https://apimodels.app/access/nano-banana-3-api-pricing · https://apimodels.app/blog/nano-banana-3-deep-review
 - HappyWan (Alibaba Wan 4.0) 45s Video Guide & 184 Prompts: https://apimodels.app/happywan-guide · https://apimodels.app/happywan-prompts
 - Unified Multimodal API Overview: https://apimodels.app/unified-api
