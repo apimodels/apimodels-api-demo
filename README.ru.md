@@ -101,4 +101,10 @@ wire_api = "responses"
 | `curl/text-to-speech.sh` | `eleven-tts-flash` | `~$0.004` | **Да** |
 | `python/clean_rgba_to_3d_router.py` | `nano-banana-3` -> `seed3d-3.0` / `hunyuan-3d-3.6` / `tripo-3d` | от `$0.15` (после пополнения от `$10`) | Для пакета 3D пополните от `$10` |
 
+---
+
+## Открытая 2D Anime & Comic студия и MCP-сервер: CharaCraft (`4 479` MIT-ассетов)
+
+- **[CharaCraft — Open-Source 2D Anime & Western Comic AI Character Studio](https://github.com/stimQQ/characraft)** ([Веб-студия без установки](https://characraft.wqtfdmscd.workers.dev) · [Удалённый Streamable HTTP `/mcp`](https://characraft.wqtfdmscd.workers.dev/mcp) · [Python 3 пайплайн без зависимостей](https://gist.github.com/stimQQ/ca03aa9c197128b1cbc0c0bb49aaaf0a)) — **4 479** открытых референсов под лицензией MIT (1 000 листов персонажей 3:2, 1 400 костюмов в 15 расцветках, 640 портретов и 1 439 3D-поз с картами глубины) с прямой интеграцией **`doubao-seedream-5-5`** и видеогенерации **`happywan`** через единый ключ APIMODELS.
+
 Актуальный прайс-лист всех моделей: **[apimodels.app/ru/models](https://apimodels.app/ru/models)** · Статистика аптайма за 30 дней: **[apimodels.app/reliability](https://apimodels.app/reliability)**.
